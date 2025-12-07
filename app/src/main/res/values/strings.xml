@@ -1,4 +1,58 @@
 <resources>
     <string name="app_name">pr3_kma</string>
     <string name="tv">Мобильное Tv</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="my_list">My List</string>
+    <string name="details">Подробнее</string>
+    <string name="search">Поиск</string>
+    <string-array name="drama">
+        <item>The+Shawshank+Redemption</item>
+        <item>The+Godfather</item>
+        <item>Forrest+Gump</item>
+        <item>Schindlers+List</item>
+        <item>12+Angry+Men</item>
+        <item>The+Pursuit+of+Happyness</item>
+    </string-array>
+    <string-array name="comedy">
+        <item>Superbad</item>
+        <item>Step+Brothers</item>
+        <item>The+Hangover</item>
+        <item>Bridesmaids</item>
+        <item>Anchorman</item>
+        <item>Ghostbusters</item>
+    </string-array>
+    <string-array name="action">
+        <item>Mad+Max:+Fury+Road</item>
+        <item>Die+Hard</item>
+        <item>John+Wick</item>
+        <item>The+Dark+Knight</item>
+        <item>Mission:+Impossible</item>
+        <item>The+Avengers</item>
+    </string-array>
+    <string-array name="scifi">
+        <item>Blade+Runner+2049</item>
+        <item>Interstellar</item>
+        <item>The+Matrix</item>
+        <item>Inception</item>
+        <item>Arrival</item>
+        <item>2001:+A+Space+Odyssey</item>
+    </string-array>
+    <string-array name="triller">
+        <item>Se7en</item>
+        <item>Silence+of+the+Lambs</item>
+        <item>Gone+Girl</item>
+        <item>Shutter+Island</item>
+        <item>Prisoners</item>
+        <item>The+Sixth+Sense</item>
+    </string-array>
+    <string-array name="detective">
+        <item>Chinatown</item>
+        <item>LA+Confidential</item>
+        <item>Sherlock+Holmes</item>
+        <item>The+Maltese+Falcon</item>
+        <item>Knives+Out</item>
+        <item>Memento</item>
+    </string-array>
 </resources>
