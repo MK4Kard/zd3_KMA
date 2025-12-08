@@ -8,6 +8,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.TextView
+import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.RecyclerView
 import com.android.volley.toolbox.StringRequest
 import com.android.volley.Request
@@ -15,7 +16,8 @@ import com.android.volley.toolbox.Volley
 import com.squareup.picasso.Picasso
 import org.json.JSONObject
 
-class MovieRecycler(val context: Context, val list: Array<String>) : RecyclerView.Adapter<MovieRecycler.MyVH>() {
+class MovieRecycler(val context: Context, val list: Array<String>,
+                    val onDetailsClick: (String) -> Unit) : RecyclerView.Adapter<MovieRecycler.MyVH>() {
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): MovieRecycler.MyVH {
         val root = LayoutInflater.from(context).inflate(R.layout.list_item, parent, false)
@@ -26,6 +28,7 @@ class MovieRecycler(val context: Context, val list: Array<String>) : RecyclerVie
         val imageView: ImageView = itemView.findViewById(R.id.image)
         val title: TextView = itemView.findViewById(R.id.title)
         val descr: TextView = itemView.findViewById(R.id.description)
+        val details_btn: TextView = itemView.findViewById(R.id.btn_details)
     }
 
     override fun onBindViewHolder(holder: MyVH, position: Int) {
@@ -40,6 +43,10 @@ class MovieRecycler(val context: Context, val list: Array<String>) : RecyclerVie
             Picasso.get()
                 .load(poster)
                 .into(holder.imageView)
+        }
+
+        holder.details_btn.setOnClickListener {
+            onDetailsClick(movieTitle)
         }
     }
 

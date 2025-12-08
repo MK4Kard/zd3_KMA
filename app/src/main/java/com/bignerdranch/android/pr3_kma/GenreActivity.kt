@@ -34,6 +34,17 @@ class GenreActivity : Activity() {
 
         val rec: RecyclerView = findViewById(R.id.recyclers)
         rec.layoutManager = GridLayoutManager(this, 2)
-        rec.adapter = MovieRecycler(this, array)
+        rec.adapter = MovieRecycler(this, array) { movieTitle ->
+            openInfoFragment(movieTitle)
+        }
+    }
+
+    fun openInfoFragment(movieTitle: String) {
+        val fragment = InfoMovieFragment.newInstance(movieTitle)
+
+        fragmentManager.beginTransaction()
+            .replace(R.id.fragment_layout, fragment)
+            .addToBackStack(null)
+            .commit()
     }
 }

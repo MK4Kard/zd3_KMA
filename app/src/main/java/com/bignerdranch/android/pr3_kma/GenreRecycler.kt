@@ -29,7 +29,7 @@ class GenreRecycler(val context: Context, val list: ArrayList<Genres>) : Recycle
 
         holder.details_btn.setOnClickListener {
             val intent = Intent(context, GenreActivity::class.java)
-            intent.putExtra("GENRE", holder.title)
+            intent.putExtra("GENRE", holder.title.text)
             context.startActivity(intent)
         }
     }
