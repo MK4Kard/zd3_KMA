@@ -6,6 +6,7 @@ import android.os.Bundle
 import android.os.CountDownTimer
 import android.view.View
 import android.widget.EditText
+import com.google.android.material.snackbar.Snackbar
 
 
 class SignInActivity : Activity() {
@@ -25,12 +26,7 @@ class SignInActivity : Activity() {
             startActivity(intent)
         }
         else {
-            val alert = AlertDialog.Builder(this)
-                .setTitle("Ошибка")
-                .setMessage("У вас есть пустые поля")
-                .setPositiveButton("Ok", null)
-                .create()
-                .show()
+            Snackbar.make(view, "Заполните поля!", Snackbar.LENGTH_SHORT).show()
         }
     }
 }
